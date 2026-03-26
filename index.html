@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurangabad Fracture Clinic - Best Orthopedic Surgeon | Expert Fracture Treatment</title>
+    <meta name="description" content="Top-rated orthopedic clinic in Aurangabad offering expert fracture treatment, spine care, and orthopedic surgery. Dr. Sushil Kamal - 4.9★ rated.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gradient-blue { background: linear-gradient(135deg, #0066cc 0%, #004a99 100%); }
+        .gradient-dark { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); }
+        .text-gradient { background: linear-gradient(135deg, #0066cc 0%, #004a99 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .float-animation { animation: float 3s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+        .hover-lift { transition: all 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,102,204,0.15); }
+        .modal-hidden { display: none; }
+        .modal-visible { display: flex; }
+        @keyframes slideIn { from { transform: translateY(20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+        .modal-content { animation: slideIn 0.3s ease; }
+        .otp-input { width: 50px; height: 50px; font-size: 24px; text-align: center; font-weight: bold; }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 gradient-blue text-white shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <i class="fas fa-bone text-2xl"></i>
+                <div>
+                    <h1 class="text-xl font-bold">Aurangabad Fracture Clinic</h1>
+                    <p class="text-xs opacity-90">Centre for Complete Ortho Care</p>
+                </div>
+            </div>
+            <div class="flex gap-6 text-sm font-medium max-sm:gap-3">
+                <a href="#about" class="hover:text-blue-200 transition">About</a>
+                <a href="#services" class="hover:text-blue-200 transition">Services</a>
+                <a href="#contact" class="hover:text-blue-200 transition">Contact</a>
+                <a href="tel:7979733679" class="bg-white text-blue-600 px-4 py-2 rounded-lg font-bold hover:bg-blue-50">Call Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-blue text-white py-20 px-4">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-5xl font-bold mb-4 leading-tight">Bihar's Most Trusted<br><span class="text-blue-200">Orthopedic Surgeon</span></h2>
+                <p class="text-lg mb-8 opacity-95">Expert fracture treatment, spine care & orthopedic surgery with 1000's successful treaments</p>
+                <div class="flex gap-4">
+                    <a href="tel:7979733679" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-bold hover:bg-blue-50 transition">Call: 7979733679</a>
+                    <button onclick="openBookingModal()" class="border-2 border-white px-8 py-3 rounded-lg font-bold hover:bg-blue-500 transition">Book Appointment</button>
+                </div>
+                <div class="flex gap-8 mt-12 text-sm">
+                    <div><p class="text-2xl font-bold">4.9★</p><p class="opacity-75">214+ Reviews</p></div>
+                    <div><p class="text-2xl font-bold">10am-8pm</p><p class="opacity-75">Daily Service</p></div>
+                    <div><p class="text-2xl font-bold">20 Min</p><p class="opacity-75">Avg. Wait Time</p></div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="bg-blue-400 rounded-2xl overflow-hidden shadow-2xl float-animation">
+                    <img src="doctor_chanmber_afc.webp" alt="Modern Doctor Chamber" class="w-full h-96 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-12 text-gray-900">Why Choose Us?</h3>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="hover-lift bg-white p-8 rounded-xl shadow">
+                    <i class="fas fa-stethoscope text-3xl text-blue-600 mb-4"></i>
+                    <h4 class="font-bold mb-2 text-gray-900">Expert Orthopedics</h4>
+                    <p class="text-sm text-gray-600">Dr. Sushil Kamal - Best orthopedic surgeon in Aurangabad with specialized fracture treatment</p>
+                </div>
+                <div class="hover-lift bg-white p-8 rounded-xl shadow">
+                    <i class="fas fa-microscope text-3xl text-blue-600 mb-4"></i>
+                    <h4 class="font-bold mb-2 text-gray-900">Modern Equipment</h4>
+                    <p class="text-sm text-gray-600">State-of-the-art diagnostic and surgical equipment for accurate treatment</p>
+                </div>
+                <div class="hover-lift bg-white p-8 rounded-xl shadow">
+                    <i class="fas fa-check-circle text-3xl text-blue-600 mb-4"></i>
+                    <h4 class="font-bold mb-2 text-gray-900">Non-Surgical Options</h4>
+                    <p class="text-sm text-gray-600">80-90% spine issues resolved without surgery through proper diagnosis</p>
+                </div>
+                <div class="hover-lift bg-white p-8 rounded-xl shadow">
+                    <i class="fas fa-hospital-user text-3xl text-blue-600 mb-4"></i>
+                    <h4 class="font-bold mb-2 text-gray-900">Complete Care</h4>
+                    <p class="text-sm text-gray-600">Rehabilitation, post-operative care, and physiotherapy services</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-12 text-gray-900">Our Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-xl border-l-4 border-blue-600">
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3"><i class="fas fa-bone text-blue-600"></i> Fracture Treatment</h4>
+                    <p class="text-gray-700 text-sm">Comprehensive care for all types of fractures - simple to complex, emergency to chronic</p>
+                </div>
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-xl border-l-4 border-blue-600">
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3"><i class="fas fa-spine text-blue-600"></i> Spine & Disc Disorders</h4>
+                    <p class="text-gray-700 text-sm">Non-surgical & surgical treatment for back pain, disc herniation, and spine deformities</p>
+                </div>
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-xl border-l-4 border-blue-600">
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3"><i class="fas fa-people-group text-blue-600"></i> Sports Injuries</h4>
+                    <p class="text-gray-700 text-sm">Expert recovery care for athletes and active individuals</p>
+                </div>
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-xl border-l-4 border-blue-600">
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3"><i class="fas fa-person-hiking text-blue-600"></i> Orthopedic Surgery</h4>
+                    <p class="text-gray-700 text-sm">Minimally invasive to advanced surgical techniques with fastest recovery</p>
+                </div>
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-xl border-l-4 border-blue-600">
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3"><i class="fas fa-heartbeat text-blue-600"></i> Physiotherapy</h4>
+                    <p class="text-gray-700 text-sm">Post-operative rehabilitation and physical therapy with modern equipment</p>
+                </div>
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-xl border-l-4 border-blue-600">
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3"><i class="fas fa-child text-blue-600"></i> Pediatric Orthopedics</h4>
+                    <p class="text-gray-700 text-sm">Specialized care for children's orthopedic problems including clubfoot</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-12 text-gray-900">Our Facility</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="group rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <div class="bg-gray-300 relative overflow-hidden flex items-center justify-center aspect-video">
+                        <img src="doctor_in_OT_afc.webp" alt="Modern Operating Theatre" class="w-full h-full object-contain group-hover:scale-110 transition duration-300">
+                    </div>
+                    <div class="bg-white p-4">
+                        <h4 class="font-bold text-gray-900">Advanced Operating Theatre</h4>
+                        <p class="text-sm text-gray-600">State-of-the-art surgical facility</p>
+                    </div>
+                </div>
+                <div class="group rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <div class="bg-gray-300 relative overflow-hidden flex items-center justify-center aspect-video">
+                        <img src="ortho_rehabilitation_equipments_room_afc.webp" alt="Rehabilitation Equipment" class="w-full h-full object-contain group-hover:scale-110 transition duration-300">
+                    </div>
+                    <div class="bg-white p-4">
+                        <h4 class="font-bold text-gray-900">Modern Rehabilitation Equipment</h4>
+                        <p class="text-sm text-gray-600">Latest physiotherapy technology</p>
+                    </div>
+                </div>
+                <div class="group rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <div class="bg-gray-300 relative overflow-hidden flex items-center justify-center aspect-video">
+                        <img src="doctor_chanmber_afc.webp" alt="Doctor Chamber" class="w-full h-full object-contain group-hover:scale-110 transition duration-300">
+                    </div>
+                    <div class="bg-white p-4">
+                        <h4 class="font-bold text-gray-900">Consultation Chamber</h4>
+                        <p class="text-sm text-gray-600">Comfortable patient consultation space</p>
+                    </div>
+                </div>
+                <div class="group rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <div class="bg-gray-300 relative overflow-hidden flex items-center justify-center aspect-video">
+                        <img src="doctor_with_modern_equiment_machines.webp" alt="Modern Equipment" class="w-full h-full object-contain group-hover:scale-110 transition duration-300">
+                    </div>
+                    <div class="bg-white p-4">
+                        <h4 class="font-bold text-gray-900">Diagnostic Equipment</h4>
+                        <p class="text-sm text-gray-600">Modern imaging and diagnostic tools</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="gradient-blue text-white py-16 px-4">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <h3 class="text-4xl font-bold mb-2">1000's+</h3>
+                <p class="text-blue-200">Satisfied Patients</p>
+            </div>
+            <div>
+                <h3 class="text-4xl font-bold mb-2">4.9★</h3>
+                <p class="text-blue-200">Google Rating</p>
+            </div>
+            <div>
+                <h3 class="text-4xl font-bold mb-2">10am-8pm</h3>
+                <p class="text-blue-200">Available Daily</p>
+            </div>
+            <div>
+                <h3 class="text-4xl font-bold mb-2">5★</h3>
+                <p class="text-blue-200"> Multiple Awards Won</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-12 text-gray-900">Patient Testimonials</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white border-l-4 border-blue-600 p-6 rounded-lg shadow hover-lift">
+                    <div class="flex gap-1 mb-3">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-3 text-sm">"Best treatment Dr sushil kamal orthopedic surgeon very good staff shubham"</p>
+                    <p class="font-bold text-gray-900 text-sm">- Ajmal Raza</p>
+                </div>
+                <div class="bg-white border-l-4 border-blue-600 p-6 rounded-lg shadow hover-lift">
+                    <div class="flex gap-1 mb-3">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-3 text-sm">"I have done my operation of leg here it was very good experience"</p>
+                    <p class="font-bold text-gray-900 text-sm">- Deepak Kumar</p>
+                </div>
+                <div class="bg-white border-l-4 border-blue-600 p-6 rounded-lg shadow hover-lift">
+                    <div class="flex gap-1 mb-3">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-3 text-sm">"Good facility, good behaviour, and excellent medical expertise"</p>
+                    <p class="font-bold text-gray-900 text-sm">- Amarjeet Kumar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h3 class="text-3xl font-bold mb-6 text-gray-900">About Our Clinic</h3>
+                <p class="text-gray-700 mb-4">Aurangabad Fracture Clinic is a dedicated orthopedic center offering complete bone and joint care in Naga Bigha, Aurangabad, Bihar.</p>
+                <p class="text-gray-700 mb-4"><strong>Our Philosophy:</strong> 80-90% of spine and nerve issues don't require surgery. With proper diagnosis and expert guidance, we provide effective non-surgical treatments first.</p>
+                <p class="text-gray-700 mb-6">We combine traditional orthopedic expertise with modern diagnostic and surgical technology to deliver the best outcomes.</p>
+                <div class="space-y-3">
+                    <div class="flex gap-3">
+                        <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                        <p class="text-gray-700"><strong>Location:</strong> Naga Bigha Road, Gurdeo Nagar, Aurangabad, Bihar 824101</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                        <p class="text-gray-700"><strong>Hours:</strong> 10:00 AM - 8:00 PM (Daily)</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                        <p class="text-gray-700"><strong>Wait Time:</strong> 20 minutes to 1.5 hours average</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="bg-gradient-to-br from-blue-100 to-blue-50 rounded-2xl p-8 border-2 border-blue-200">
+                    <h4 class="text-2xl font-bold text-blue-900 mb-6">Complete Bone & Nerve Care</h4>
+                    <p class="text-gray-700 text-sm mb-6">Expert treatment for all orthopedic and nerve-related issues</p>
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-lg">
+                            <p class="text-sm font-bold text-blue-600 mb-1">Non-Surgical First Approach</p>
+                            <p class="text-xs text-gray-600">Comprehensive conservative treatment options</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg">
+                            <p class="text-sm font-bold text-blue-600 mb-1">Advanced Diagnostics</p>
+                            <p class="text-xs text-gray-600">Accurate imaging and analysis</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg">
+                            <p class="text-sm font-bold text-blue-600 mb-1">Expert Surgical Care</p>
+                            <p class="text-xs text-gray-600">When surgery is necessary, best outcomes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="gradient-dark text-white py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h3 class="text-3xl font-bold mb-4">Don't Let Bone & Joint Pain Limit You</h3>
+            <p class="text-lg mb-8 opacity-90">Get expert orthopedic care from Aurangabad's most trusted fracture clinic</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:7979733679" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-bold hover:bg-blue-50 transition text-lg">
+                    <i class="fas fa-phone mr-2"></i> Call: 7979733679
+                </a>
+                <button onclick="openBookingModal()" class="border-2 border-white px-8 py-4 rounded-lg font-bold hover:bg-white hover:text-blue-600 transition text-lg">
+                    <i class="fas fa-calendar mr-2"></i> Book Appointment
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-12 text-gray-900">Get In Touch</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow text-center hover-lift">
+                    <i class="fas fa-phone text-4xl text-blue-600 mb-4"></i>
+                    <h4 class="font-bold text-gray-900 mb-2">Phone</h4>
+                    <a href="tel:7979733679" class="text-blue-600 font-bold hover:underline">7979733679</a>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow text-center hover-lift">
+                    <i class="fas fa-map-marker-alt text-4xl text-blue-600 mb-4"></i>
+                    <h4 class="font-bold text-gray-900 mb-2">Location</h4>
+                    <p class="text-gray-700 text-sm">Naga Bigha Road, Gurdeo Nagar<br>Aurangabad, Bihar 824101</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow text-center hover-lift">
+                    <i class="fas fa-clock text-4xl text-blue-600 mb-4"></i>
+                    <h4 class="font-bold text-gray-900 mb-2">Hours</h4>
+                    <p class="text-gray-700 text-sm">10:00 AM - 8:00 PM<br>Daily Service</p>
+                </div>
+            </div>
+            <div class="mt-8 bg-white p-8 rounded-xl shadow">
+                <h4 class="font-bold text-gray-900 mb-6">Follow Us On Social Media</h4>
+                <div class="flex justify-center gap-6">
+                    <a href="#" class="text-3xl text-blue-600 hover:scale-110 transition"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-3xl text-pink-500 hover:scale-110 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-3xl text-red-600 hover:scale-110 transition"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal-hidden fixed inset-0 bg-black bg-opacity-50 z-50 items-center justify-center p-4">
+        <div class="modal-content bg-white rounded-2xl shadow-2xl max-w-md w-full">
+            <!-- Close Button -->
+            <div class="flex justify-end p-4">
+                <button onclick="closeBookingModal()" class="text-gray-500 hover:text-gray-700 text-2xl">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Phone Form -->
+            <div id="phoneForm" class="px-6 pb-6">
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">Book Your Appointment</h3>
+                <p class="text-gray-600 text-sm mb-6">Get expert orthopedic consultation</p>
+                <form onsubmit="sendOTP(event)">
+                    <div class="mb-4">
+                        <label class="block text-gray-700 font-semibold mb-2">Full Name</label>
+                        <input type="text" id="userName" required class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" placeholder="Enter your name">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-gray-700 font-semibold mb-2">Phone Number</label>
+                        <div class="flex gap-2">
+                            <select class="px-3 py-3 border-2 border-gray-300 rounded-lg focus:outline-none focus:border-blue-600">
+                                <option>+91</option>
+                            </select>
+                            <input type="tel" id="userPhone" required pattern="[0-9]{10}" maxlength="10" class="flex-1 px-4 py-3 border-2 border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" placeholder="10 digit mobile">
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">Preferred Date</label>
+                        <input type="date" id="appointmentDate" required class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:outline-none focus:border-blue-600">
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700 transition">
+                        <i class="fas fa-lock mr-2"></i> Send OTP
+                    </button>
+                </form>
+            </div>
+
+            <!-- OTP Form -->
+            <div id="otpForm" class="modal-hidden px-6 pb-6">
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">Verify OTP</h3>
+                <p class="text-gray-600 text-sm mb-2">Enter the 4-digit OTP sent to <span id="displayPhone" class="font-semibold"></span></p>
+                <p class="text-gray-600 text-xs mb-6">OTP: 1234 (for testing)</p>
+                <form onsubmit="verifyOTP(event)">
+                    <div class="flex gap-2 mb-6 justify-center">
+                        <input type="text" id="otp1" maxlength="1" class="otp-input border-2 border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" onkeyup="moveToNext(this, 'otp2')">
+                        <input type="text" id="otp2" maxlength="1" class="otp-input border-2 border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" onkeyup="moveToNext(this, 'otp3')">
+                        <input type="text" id="otp3" maxlength="1" class="otp-input border-2 border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" onkeyup="moveToNext(this, 'otp4')">
+                        <input type="text" id="otp4" maxlength="1" class="otp-input border-2 border-gray-300 rounded-lg focus:outline-none focus:border-blue-600">
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700 transition mb-3">
+                        <i class="fas fa-check mr-2"></i> Verify OTP
+                    </button>
+                    <button type="button" onclick="showPhoneForm()" class="w-full border-2 border-blue-600 text-blue-600 py-3 rounded-lg font-bold hover:bg-blue-50 transition">
+                        Change Number
+                    </button>
+                </form>
+            </div>
+
+            <!-- Success Form -->
+            <div id="successForm" class="modal-hidden px-6 pb-6 text-center">
+                <div class="mb-4">
+                    <div class="inline-block bg-green-100 text-green-600 p-4 rounded-full">
+                        <i class="fas fa-check text-3xl"></i>
+                    </div>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">Appointment Booked!</h3>
+                <p class="text-gray-600 text-sm mb-6">Your appointment has been confirmed. We'll call you soon to confirm the details.</p>
+                <div class="bg-blue-50 p-4 rounded-lg mb-6 text-left">
+                    <p class="text-sm text-gray-700 mb-2"><strong>Name:</strong> <span id="confirmName"></span></p>
+                    <p class="text-sm text-gray-700 mb-2"><strong>Phone:</strong> <span id="confirmPhone"></span></p>
+                    <p class="text-sm text-gray-700"><strong>Date:</strong> <span id="confirmDate"></span></p>
+                </div>
+                <button onclick="closeBookingModal()" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700 transition">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for Booking Modal -->
+    <script>
+        function openBookingModal() {
+            document.getElementById('bookingModal').classList.remove('modal-hidden');
+            document.getElementById('bookingModal').classList.add('modal-visible');
+            showPhoneForm();
+        }
+
+        function closeBookingModal() {
+            document.getElementById('bookingModal').classList.add('modal-hidden');
+            document.getElementById('bookingModal').classList.remove('modal-visible');
+        }
+
+        function showPhoneForm() {
+            document.getElementById('phoneForm').classList.remove('modal-hidden');
+            document.getElementById('otpForm').classList.add('modal-hidden');
+            document.getElementById('successForm').classList.add('modal-hidden');
+        }
+
+        function sendOTP(e) {
+            e.preventDefault();
+            const phone = document.getElementById('userPhone').value;
+            document.getElementById('displayPhone').textContent = '**** ' + phone.slice(-4);
+            
+            document.getElementById('phoneForm').classList.add('modal-hidden');
+            document.getElementById('otpForm').classList.remove('modal-hidden');
+            
+            // Focus first OTP input
+            document.getElementById('otp1').focus();
+        }
+
+        function moveToNext(field, nextFieldId) {
+            if (field.value.length === 1) {
+                document.getElementById(nextFieldId).focus();
+            }
+        }
+
+        function verifyOTP(e) {
+            e.preventDefault();
+            const otp = document.getElementById('otp1').value + 
+                       document.getElementById('otp2').value + 
+                       document.getElementById('otp3').value + 
+                       document.getElementById('otp4').value;
+
+            if (otp === '1234') {
+                // Show success
+                document.getElementById('confirmName').textContent = document.getElementById('userName').value;
+                document.getElementById('confirmPhone').textContent = document.getElementById('userPhone').value;
+                const date = new Date(document.getElementById('appointmentDate').value);
+                document.getElementById('confirmDate').textContent = date.toLocaleDateString('en-US', { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric' });
+
+                document.getElementById('otpForm').classList.add('modal-hidden');
+                document.getElementById('successForm').classList.remove('modal-hidden');
+            } else {
+                alert('Invalid OTP. Try again. (Correct OTP: 1234)');
+                // Clear inputs
+                document.getElementById('otp1').value = '';
+                document.getElementById('otp2').value = '';
+                document.getElementById('otp3').value = '';
+                document.getElementById('otp4').value = '';
+                document.getElementById('otp1').focus();
+            }
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('bookingModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeBookingModal();
+            }
+        });
+    </script>
+
+</body>
+</html>
